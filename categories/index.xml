@@ -4,8 +4,8 @@
     <title>Categories on SHED SHOW</title>
     <link>https://shedshow.art/categories/</link>
     <description>Recent content in Categories on SHED SHOW</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
     <copyright>SHED SHOW</copyright>
     <atom:link href="https://shedshow.art/categories/index.xml" rel="self" type="application/rss+xml" />
   </channel>
